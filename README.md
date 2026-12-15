@@ -54,6 +54,4 @@ Raw descriptors reproduce most flags, so the outlier flags largely re-express in
 - CT_TOX is a clinical-trial label drawn from a database, not a mechanism of toxicity. Outlier status shows structural difference, not causation.
 - p-values are not corrected for multiple testing across the headline tests; the feature table uses Bonferroni.
 
-## Files
-`fig1_descriptor_distributions.png`, `fig2_model_benchmark.png`, `fig3_anomaly_analysis.png`, `fig4_shap_toxicity_drivers.png`
 
